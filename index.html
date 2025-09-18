@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=filter_b_and_w" />
+    <link rel="stylesheet" href="style.css">
+    <title>Página acessível</title>
+</head>
+<body>
+    <main>
+        <div>
+            <button id="hearBtn">
+                <img src="img/ico-hear.png" alt="Botão de ferramenta de ouvir texto" title="Ferramenta de ouvir texto">
+            </button>
+            <button id="plusTxtBtn">
+                <img src="img/ico-text-plus.png" alt="Botão de ferramenta de aumentar fonte" title="Ferramenta de aumentar fonte">
+            </button>
+            <button id="minusTxtBtn">
+                <img src="img/ico-text-minus.png" alt="Botão de ferramenta de diminuir fonte" title="Ferramenta de diminuir fonte">
+            </button>
+            <button id="librasBtn">
+                <img src="img/ico-libras.png" alt="Botão de ferramenta de interpretar libras" title="Ferramenta de interpretar libras">
+            </button>
+            <button id="monoBtn">
+                <img src="img/ico-monocrom.png" alt="Botão de ferramenta monocromática" title="Ferramenta monocromática">
+            </button>
+            <button id="contrasteBtn">
+                <img src="img/ico-contraste.png" alt="Botão de ferramenta de autocontraste" title="Ferramenta de autocontraste">
+            </button>
+        </div>
+        <h1>Texto GIGANTESCO</h1>
+        <p>tome este belíssimo <a href="https://www.corinthians.com.br/noticias/nota-oficial-coletivo-lgbt">link</a> de exemplo</p>
+        <img src="img/bandeira.jfif" class="colorImg" alt="Bandeira da representatividade da comunidade LGBTQIAPN+" title="Bandeira da representatividade da comunidade LGBTQIAPN+">
+    </main>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <script src="code.js"></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app')
+    </script>
+
+</body>
+</html>
